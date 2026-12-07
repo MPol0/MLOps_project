@@ -266,12 +266,12 @@ Thumbs.db
 # Исходные данные
 data/raw/
 
-# Pytest (ДЗ2)
+# Pytest
 .pytest_cache/
 .coverage
 htmlcov/
 
-# MLflow (ДЗ2)
+# MLflow
 mlruns/
 mlartifacts/
 mlflow.db
