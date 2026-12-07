@@ -221,3 +221,57 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Виртуальные окружения Python
+.venv/
+venv/
+env/
+ENV/
+
+# Кэш Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Секреты и ключи доступа
+.env
+.env.*
+!.env.example
+.aws/
+credentials.json
+secrets.json
+
+# Временные файлы
+*.tmp
+*.log
+*.temp
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+
+# Настройки редакторов кода
+.idea/
+.vscode/
+
+# Обученные модели
+*.pkl
+*.joblib
+
+# Исходные данные
+data/raw/
+
+# Pytest (ДЗ2)
+.pytest_cache/
+.coverage
+htmlcov/
+
+# MLflow (ДЗ2)
+mlruns/
+mlartifacts/
+mlflow.db
