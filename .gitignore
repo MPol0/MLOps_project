@@ -245,6 +245,7 @@ __pycache__/
 .aws/
 credentials.json
 secrets.json
+secretkeys.py
 
 # Временные файлы
 *.tmp
