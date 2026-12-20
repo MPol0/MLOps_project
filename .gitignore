@@ -266,6 +266,7 @@ Thumbs.db
 
 # Исходные данные
 data/raw/
+data/
 
 # Pytest
 .pytest_cache/
