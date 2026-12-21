@@ -20,6 +20,7 @@ data/
 artifacts/
 *.pkl
 *.joblib
+mlruns/
 
 # Временные файлы
 *.log
